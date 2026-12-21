@@ -1388,6 +1388,12 @@ msgstr "Lisää toinen tili"
 #. interface
 #: crates/ui-egui/src/forms.rs
 #, fuzzy
+msgid "Add another address"
+msgstr "Lisää toinen osoite"
+
+#. interface
+#: crates/ui-egui/src/forms.rs
+#, fuzzy
 msgid "Add another e-mail address"
 msgstr "Lisää toinen sähköpostiosoite"
 
@@ -1659,14 +1665,14 @@ msgstr "Tasaa teksti"
 msgid "All"
 msgstr "Kaikki"
 
-#. command label, interface
-#: crates/engine/src/cmd/view.rs crates/ui-egui/src/mail_view.rs crates/ui-egui/src/nav.rs
+#. android, command label, interface
+#: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/AppDrawer.kt crates/engine/src/cmd/view.rs crates/ui-egui/src/mail_view.rs crates/ui-egui/src/nav.rs
 #, fuzzy
 msgid "All Accounts"
 msgstr "Kaikki tilit"
 
-#. interface
-#: crates/ui-egui/src/nav.rs
+#. android, interface
+#: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/UnifiedFolder.kt crates/ui-egui/src/nav.rs
 #, fuzzy
 msgid "All Archives"
 msgstr "Kaikki arkistot"
@@ -1689,20 +1695,20 @@ msgstr "Kaikki luokat"
 msgid "All Categories…"
 msgstr "Kaikki luokat…"
 
-#. interface
-#: crates/ui-egui/src/nav.rs
+#. android, interface
+#: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/UnifiedFolder.kt crates/ui-egui/src/nav.rs
 #, fuzzy
 msgid "All Deleted Items"
 msgstr "Kaikki poistetut"
 
-#. interface
-#: crates/ui-egui/src/nav.rs
+#. android, interface
+#: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/UnifiedFolder.kt crates/ui-egui/src/nav.rs
 #, fuzzy
 msgid "All Drafts"
 msgstr "Kaikki luonnokset"
 
-#. interface
-#: crates/ui-egui/src/nav.rs
+#. android, interface
+#: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/UnifiedFolder.kt crates/ui-egui/src/nav.rs
 #, fuzzy
 msgid "All Inboxes"
 msgstr "Kaikki saapuneet"
@@ -1713,8 +1719,8 @@ msgstr "Kaikki saapuneet"
 msgid "All Mailboxes"
 msgstr "Kaikki postilaatikot"
 
-#. interface
-#: crates/ui-egui/src/nav.rs
+#. android, interface
+#: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/UnifiedFolder.kt crates/ui-egui/src/nav.rs
 #, fuzzy
 msgid "All Sent Items"
 msgstr "Kaikki lähetetyt"
@@ -2778,6 +2784,12 @@ msgid "Attachments can't be opened here: save it with Save As instead."
 msgstr "Liitteitä ei voi avata täällä: tallenna se sen sijaan Tallenna nimellä -komennolla."
 
 #. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
+msgid "Attachments, calendars and contacts"
+msgstr "Liitteet, kalenterit ja yhteystiedot"
+
+#. interface
 #: crates/ui-egui/src/printing.rs
 #, fuzzy
 msgid "Attachments:"
@@ -3310,6 +3322,12 @@ msgstr "Kalenteri- ja yhteystietopalvelin"
 #, fuzzy
 msgid "Calendar and contacts"
 msgstr "Kalenteri ja yhteystiedot"
+
+#. interface
+#: crates/ui-egui/src/lib.rs
+#, fuzzy
+msgid "Calendar and contacts documents"
+msgstr "Kalenteri- ja yhteystietotiedostot"
 
 #. interface
 #: crates/ui-egui/src/calendar_sync.rs crates/ui-egui/src/lib.rs
@@ -6102,10 +6120,22 @@ msgid "Downloaded automatically"
 msgstr "Ladattu automaattisesti"
 
 #. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
+msgid "Downloaded pictures"
+msgstr "Ladatut kuvat"
+
+#. interface
 #: crates/ui-egui/src/dialogs.rs
 #, fuzzy
 msgid "Downloaded pictures and opened attachments can't be told apart by account: File › Info › Remove MailCraft's data from this computer clears them."
 msgstr "Ladattuja kuvia ja avattuja liitteitä ei voi erotella tileittäin: Tiedosto › Tiedot › Poista MailCraftin tiedot tältä tietokoneelta tyhjentää ne."
+
+#. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
+msgid "Downloaded updates"
+msgstr "Ladatut päivitykset"
 
 #. interface
 #: crates/ui-egui/src/attachment_open.rs crates/ui-egui/src/files.rs
@@ -7844,7 +7874,7 @@ msgid "Get Task"
 msgstr "Hae tehtävä"
 
 #. interface
-#: crates/ui-egui/src/opening.rs
+#: crates/ui-egui/src/data_removal.rs crates/ui-egui/src/opening.rs
 #, fuzzy
 msgid "Getting ready…"
 msgstr "Valmistellaan…"
@@ -10250,6 +10280,12 @@ msgid "Location"
 msgstr "Sijainti"
 
 #. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
+msgid "Logs"
+msgstr "Lokit"
+
+#. interface
 #: crates/ui-egui/src/reading/invitation.rs
 #, fuzzy
 msgid "Look Again"
@@ -10944,6 +10980,12 @@ msgstr "MailCraftin Google Desktop -rekisteröintiä ei ole vielä määritetty 
 #. interface
 #: crates/ui-egui/src/data_removal.rs
 #, fuzzy
+msgid "MailCraft's data"
+msgstr "MailCraftin tiedot"
+
+#. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
 msgid "MailCraft's data has been removed already"
 msgstr "MailCraftin tiedot on jo poistettu"
 
@@ -10952,6 +10994,12 @@ msgstr "MailCraftin tiedot on jo poistettu"
 #, fuzzy
 msgid "MailCraft's data has been removed: nothing is sent or received"
 msgstr "MailCraftin tiedot on poistettu: mitään ei lähetetä eikä vastaanoteta"
+
+#. interface
+#: crates/ui-egui/src/data_removal.rs crates/ui-egui/src/lib.rs
+#, fuzzy
+msgid "MailCraft's data is being removed"
+msgstr "MailCraftin tietoja poistetaan"
 
 #. interface
 #: crates/ui-egui/src/security.rs
@@ -14450,6 +14498,12 @@ msgstr "Avaa palvelun {service} sovellussalasanasivu"
 #, fuzzy
 msgid "OpenPGP key"
 msgstr "OpenPGP-avain"
+
+#. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
+msgid "Opened attachments"
+msgstr "Avatut liitteet"
 
 #. interface
 #: crates/ui-egui/src/open_shared.rs
@@ -18233,6 +18287,12 @@ msgstr "Tilin määrittäminen pysähtyi odottamatta"
 msgid "Settings"
 msgstr "Asetukset"
 
+#. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
+msgid "Settings and other files"
+msgstr "Asetukset ja muut tiedostot"
+
 #. name
 #: crates/ui-egui/src/menubar.rs
 #, fuzzy
@@ -18998,6 +19058,12 @@ msgstr "Kirjautumisosoite"
 #, fuzzy
 msgid "Sign-in cancelled"
 msgstr "Kirjautuminen peruutettiin"
+
+#. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
+msgid "Sign-ins in the system's credential store"
+msgstr "Kirjautumistiedot järjestelmän tunnistetietovarastossa"
 
 #. android, command label, interface, ribbon
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/SettingsPages.kt crates/engine/src/cmd/compose.rs crates/ui-egui/src/ribbon.rs crates/ui-egui/src/signature_files.rs
@@ -20590,6 +20656,12 @@ msgid "The calendar \"{name}\" only shows when its owner is busy: this account c
 msgstr "Kalenteri \"{name}\" näyttää vain, milloin sen omistaja on varattu: tällä tilillä sitä ei voi muuttaa."
 
 #. what a command says
+#: crates/engine/src/session.rs
+#, fuzzy
+msgid "The calendar and contacts documents in {folder} couldn't all be removed."
+msgstr "Kaikkia kansion {folder} kalenteri- ja yhteystietotiedostoja ei voitu poistaa."
+
+#. what a command says
 #: crates/engine/src/sync_driver/calendar_plan.rs
 #, fuzzy
 msgid "The calendar changes couldn't be taken in: {error}"
@@ -21334,6 +21406,12 @@ msgid "The mail, contacts, calendar, tasks and notes of a .pst file, onto this c
 msgstr ".pst-tiedoston sähköposti, yhteystiedot, kalenteri, tehtävät ja muistiinpanot tähän tietokoneeseen"
 
 #. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
+msgid "The mailbox"
+msgstr "Postilaatikko"
+
+#. interface
 #: crates/ui-egui/src/shared_mailboxes.rs
 #, fuzzy
 msgid "The mailbox at {address} can't be reached through Microsoft Graph."
@@ -21894,6 +21972,12 @@ msgid "The search found {host} in your mail domain. It isn't your mail server, a
 msgstr "Haku löysi palvelimen {host} sähköpostisi toimialueelta. Se ei ole postipalvelimesi, ja se voi olla verkkosivusto eikä kalenteripalvelin. Lähetetäänkö salasanasi sinne?"
 
 #. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
+msgid "The search index"
+msgstr "Hakuhakemisto"
+
+#. interface
 #: crates/ui-egui/src/dav_find.rs
 #, fuzzy
 msgid "The search was sent to {host}, which isn't one of your servers. Send your password there?"
@@ -22084,6 +22168,12 @@ msgstr "palvelimella on vähintään {total} kansiota: yksi ajo lukee niistä en
 #, fuzzy
 msgid "The server has at least {total} folders: their list was too long to read whole, and the folders after them were left out"
 msgstr "palvelimella on vähintään {total} kansiota: niiden luettelo oli liian pitkä luettavaksi kokonaan, ja sen jälkeiset kansiot jätettiin pois"
+
+#. interface
+#: crates/ui-egui/src/ews_mail.rs
+#, fuzzy
+msgid "The server has no online archive for this mailbox ({account})"
+msgstr "Palvelimella ei ole tämän postilaatikon verkkoarkistoa ({account})"
 
 #. why a mail server couldn't be used
 #: crates/net/src/sync.rs
@@ -22624,6 +22714,12 @@ msgstr "Tehtäviä ei voitu ottaa vastaan: {error}"
 #, fuzzy
 msgid "The to-dos sent couldn't be noted: {error}"
 msgstr "Lähetettyjä tehtäviä ei voitu kirjata: {error}"
+
+#. interface
+#: crates/ui-egui/src/task_sync.rs
+#, fuzzy
+msgid "The to-dos weren't kept in step: the account's sign-in changed while they were being asked for. They're asked for again once the account is signed in."
+msgstr "Tehtäviä ei synkronoitu: tilin kirjautuminen muuttui niitä haettaessa. Ne haetaan uudelleen, kun tilille on kirjauduttu."
 
 #. interface
 #: crates/ui-egui/src/account_setup/exchange.rs
@@ -23178,6 +23274,12 @@ msgstr "Tämä kalenteri on kopio verkossa olevasta kalenterista. Poista se peru
 #, fuzzy
 msgid "This calendar isn't connected to your account yet. What changes elsewhere doesn't show here, and what you change here stays on this computer."
 msgstr "Tätä kalenteria ei ole vielä yhdistetty tiliisi. Muualla tehdyt muutokset eivät näy täällä, ja täällä tekemäsi muutokset jäävät tähän tietokoneeseen."
+
+#. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
+msgid "This can't be stopped. When it is done, MailCraft says what couldn't be removed, if anything, and quits."
+msgstr "Tätä ei voi keskeyttää. Kun poisto on valmis, MailCraft kertoo, mitä ei voitu poistaa, jos mitään, ja sulkeutuu."
 
 #. what a command says
 #: crates/engine/src/cmd/category.rs
@@ -29444,6 +29546,12 @@ msgid "the reminder time must be in the future"
 msgstr "muistutusajan on oltava tulevaisuudessa"
 
 #. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
+msgid "the removal stopped before it was done"
+msgstr "poisto keskeytyi ennen kuin se valmistui"
+
+#. interface
 #: crates/ui-egui/src/reading/unsubscribe.rs
 #, fuzzy
 msgid "the request was lost"
@@ -31946,6 +32054,14 @@ msgstr[0] "{n} tiedosto tai kansio jätetään pois: ei postilaatikkotiedosto, l
 msgstr[1] "{n} tiedostoa tai kansiota jätetään pois: ei postilaatikkotiedostoja, linkkejä tai ylittää rajan"
 
 #. interface
+#: crates/ui-egui/src/data_removal.rs
+#, fuzzy
+msgid "{n} file or folder removed"
+msgid_plural "{n} files and folders removed"
+msgstr[0] "{n} tiedosto tai kansio poistettu"
+msgstr[1] "{n} tiedostoa ja kansiota poistettu"
+
+#. interface
 #: crates/ui-egui/src/import_tree.rs
 #, fuzzy
 msgid "{n} folder"
@@ -32358,6 +32474,14 @@ msgid "{n} more folder isn't listed."
 msgid_plural "{n} more folders aren't listed."
 msgstr[0] "{n} kansio lisää ei näy luettelossa."
 msgstr[1] "{n} kansiota lisää ei näy luettelossa."
+
+#. what a command says
+#: crates/engine/src/session.rs
+#, fuzzy
+msgid "{n} more folder of such documents couldn't be removed."
+msgid_plural "{n} more folders of such documents couldn't be removed."
+msgstr[0] "Vielä {n} tällaisten tiedostojen kansio jäi poistamatta."
+msgstr[1] "Vielä {n} tällaisten tiedostojen kansiota jäi poistamatta."
 
 #. interface
 #: crates/ui-egui/src/meeting_dialogs/share.rs
